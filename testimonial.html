@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testimonial | Ruelle's Donut</title>
+  <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+
+<body>
+<header>
+    <h1>Ruelle's Donut</h1>
+    <nav>
+        <a href="ramaweb.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="service.html" class="active">Service</a>
+        <a href="product.html">Product</a>
+        <a href="testimonial.html">Testimonial</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    
+    <div class="header-icons-group">
+        
+        <a href="login.html" class="icon-link"><i class="fas fa-user"></i></a>
+        
+        <a href="cart.html" class="icon-link cart-icon-header">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count">0</span> 
+        </a>
+    </div>
+</header>
+
+  <div class="page-header text-center">
+    <div class="container">
+      <h2>Our Customers Say</h2>
+    </div>
+  </div>
+
+  <!-- 🌟 Testimonial Section -->
+  <section class="testimonials">
+    <h3 class="section-title">What they're saying about us</h3>
+
+    <!-- Swiper Container -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        
+        <!-- Slide 1 -->
+        <div class="swiper-slide testimonial-card">
+          <p class="quote">
+            “Donat ini menawarkan perpaduan tekstur dan rasa yang memanjakan. Kelembutan khas dari donatnya berpadu sempurna dengan lapisan cokelat yang kaya. 
+            Poin utamanya terletak pada drizzle cokelat yang memberikan sentuhan manis dan sedikit rasa pahit yang seimbang. 
+            Rasa cokelat ini diperkaya dengan lapisan krim vanila yang membuat keseluruhan rasa menjadi creamy dan lebih kompleks.”
+          </p>
+          <img src="image/fotocewek1.jpeg" alt="Customer 1" class="testimonial-img">
+          <h4>Alicia Roberts</h4>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide testimonial-card">
+          <p class="quote">
+            “Dasarnya adalah donat yang lembut dan empuk. Keistimewaannya terletak pada lapisan abon di atasnya, 
+            yang memberikan cita rasa gurih dan asin yang kuat, sangat nikmat sebagai kontras dari rasa donat manis pada umumnya. 
+            Ini menciptakan sensasi rasa yang kompleks—manis lembut dari donat, dipadukan dengan rasa savory dan tekstur renyah dari abon,
+            cocok sebagai camilan mengenyangkan.”
+          </p>
+          <img src="image/FOTOLANANG1.jpeg" alt="Customer 2" class="testimonial-img">
+          <h4>James Anderson</h4>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="swiper-slide testimonial-card">
+          <p class="quote">
+            “Donat ini memiliki adonan yang sangat lembut. disempurnakan dengan lapisan yang ditaburi potongan kacang almond. 
+            Rasa donatnya dominan manis, namun rasa manis tersebut diimbangi dengan sentuhan gurih dan nutty (kacang) dari almond itu sendiri. 
+            Bagian terbaiknya adalah tekstur crunchy atau renyah dari almond yang berpadu dengan kelembutan donat, memberikan pengalaman mengunyah yang sangat menyenangkan.”
+          </p>
+          <img src="image/fotocowok1.jpeg" alt="Customer 3" class="testimonial-img">
+          <h4>Daniel Thompson</h4>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="swiper-slide testimonial-card">
+          <p class="quote">
+            “Donat ini memiliki dasar adonan yang sangat lembut. Bintang utamanya adalah lapisan Glaze Green Tea yang melapisinya. 
+            Glaze ini memberikan sentuhan manis yang pas, dipadukan dengan aroma dan rasa khas teh hijau (matcha) yang sedikit pahit dan earthy. 
+            Perpaduan ini menciptakan rasa yang seimbang, tidak terlalu manis, dan sangat menyegarkan. Donat ini sangat cocok dinikmati sebagai teman santai.”
+          </p>
+          <img src="image/fotocewek2.jpeg" alt="Customer 4" class="testimonial-img">
+          <h4>Olivia Martinez/h4>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="swiper-slide testimonial-card">
+          <p class="quote">
+            “Donat ini memiliki dasar yang sangat lembut dan empuk. Rasa khasnya datang dari lapisan bubuk matcha. 
+            Bubuk ini memberikan rasa pahit earthy yang autentik dari teh hijau, yang berpadu dengan manisnya donat. 
+            Kombinasi ini menghasilkan rasa yang kompleks, tidak terlalu manis,
+            Donat Matcha ini sangat cocok bagi mereka yang menyukai matcha latte dan menginginkan sensasi rasa yang serupa dalam bentuk donat.”
+          </p>
+          <img src="image/fotolanang.jpeg" alt="Customer 4" class="testimonial-img">
+          <h4>James Anderson</h4>
+        </div>
+
+      </div>
+
+      <!-- Tombol Navigasi -->
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+
+      <!-- Bulatan Pagination -->
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Ruelle's Donut | All Rights Reserved</p>
+  </footer>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Swiper Init -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      loop: true,
+      spaceBetween: 30,
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      breakpoints: {
+        0: { slidesPerView: 1 },      // 1 slide di HP
+        768: { slidesPerView: 2 },    // 2 slide di layar besar
+      },
+    });
+  </script>
+</body>
+</html>
